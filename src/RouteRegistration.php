@@ -9,7 +9,7 @@ namespace Radebatz\OpenApi\Routing;
  * no `__serialize()` and so cannot survive a PSR-16 cache round-trip. Adapters therefore need
  * no swagger-php dependency of their own.
  */
-final readonly class RouteRegistration
+readonly class RouteRegistration
 {
     /**
      * @param string                                                                                               $path       URL path with OpenAPI placeholders, prefixes already composed — `/api/v1/pets/{id}`
